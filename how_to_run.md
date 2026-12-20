@@ -1,4 +1,4 @@
-# Autonomous Vehicles on Unstructured Indian Roads (SIH 2026 — PS 26037)
+# Autonomous Vehicles on Unstructured Indian Roads (Execution Guide)
 ## Complete Execution & Operational Verification Guide
 
 This guide provides the **complete prerequisites, required MATLAB toolboxes, and unified step-by-step instructions** to initialize, verify, simulate, and record all scenarios in the autonomous driving software stack.
@@ -38,7 +38,7 @@ Follow this unified workflow inside the **MATLAB Command Window**:
 Ensure your current MATLAB working directory is the project root:
 
 ### Step 2: One-Click Environment Startup (`startup`)
-Run the unified startup script once to automatically register all modular subdirectories (`main`, `vehicle_dynamics`, `scenarios/matlab`, `scenarios/verification`, `perception`, `Sensor_fusion`, `Trajectory`, `Path_planning_decision`) onto the MATLAB path:
+Run the unified startup script once to automatically register all modular subdirectories (`main`, `Vehicle_dynamics`, `scenarios/matlab`, `scenarios/verification`, `Perception`, `Sensor_fusion`, `Trajectory`, `Path_planning_decision`) onto the MATLAB path:
 ```matlab
 startup
 ```
@@ -112,9 +112,9 @@ run_instruction('CPNCO', 'pp', '3d')
 **Outputs generated:**
 - Latest video: `unreal_simulation_video.mp4` (in root directory)
 - Preserved run logs: `logs/run_<TIMESTAMP>_<SCENARIO>_<CONTROLLER>/`
-  - `unreal_simulation_video.mp4` — Full HD 30 FPS video recording
-  - `images/surround_cockpit/` — Multi-camera HUD frames
-  - `graphs/` — Speed, steering, lateral error, and TTC plots
+  - `unreal_simulation_video.mp4`: Full HD 30 FPS video recording
+  - `images/surround_cockpit/`: Multi-camera HUD frames
+  - `graphs/`: Speed, steering, lateral error, and TTC plots
 
 ---
 
